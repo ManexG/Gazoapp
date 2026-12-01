@@ -73,10 +73,10 @@ com.example.gazoapp
 - [x] Tema Material3 con foco en accesibilidad (contraste, tamaños táctiles, uso a una mano: FAB abajo). Pendiente menor para Fase 7: el ícono del menú usa `Text("☰")` en vez de `Icon` con `contentDescription`.
 
 ### Fase 4 – Pantallas CRUD (2 días)
-- [ ] **Catálogo** (RF-02, RF-05): `LazyColumn` + `Card`, búsqueda insensible a mayúsculas (nombre/municipio), filtros por combustible, estado y nivel de saturación; "Sin evaluaciones"/"Sin reporte reciente".
-- [ ] **Formulario reutilizable** (RF-01, RF-03): alta y edición con `OutlinedTextField`, validaciones con mensajes claros, FAB para agregar, bloqueo al llenarse la capacidad; al guardar, registra el `RegistroPrecio` correspondiente si hay precio nuevo o modificado.
-- [ ] **Detalle**: datos, precios, evaluaciones, últimos reportes, editar/eliminar, accesos a "Mis cargas" e "Historial de precios" de esa estación.
-- [ ] **Eliminar** (RF-04): `AlertDialog` de confirmación + cascada (incluye cargas y registros de precio).
+- [x] **Catálogo** (RF-02, RF-05): `LazyColumn` + `Card`, búsqueda insensible a mayúsculas (nombre/municipio), filtros por combustible, estado y nivel de saturación; "Sin evaluaciones"/"Sin reporte reciente".
+- [x] **Formulario reutilizable** (RF-01, RF-03): alta y edición con `OutlinedTextField`, validaciones con mensajes claros, FAB para agregar, bloqueo al llenarse la capacidad; al guardar, registra el `RegistroPrecio` correspondiente si hay precio nuevo o modificado.
+- [x] **Detalle**: datos, precios, evaluaciones, últimos reportes, editar/eliminar, accesos a "Mis cargas" e "Historial de precios" de esa estación.
+- [x] **Eliminar** (RF-04): `AlertDialog` de confirmación + cascada (incluye cargas y registros de precio).
 
 ### Fase 5 – Pantallas analíticas (2 días)
 - [x] **Inicio / Panel** (RF-12): totales, activas, mín/máx/prom por combustible, mejor evaluada (solo con datos suficientes), accesos rápidos.
